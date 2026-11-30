@@ -39,7 +39,7 @@
   {"id": "sayaratech", "name": "سيارتك", "nameEn": "SayaraTech", "description": "خدمات العناية بسيارتك: غسيل، تغيير زيت، إطارات وبطاريات", "categories": ["cars"], "url": "https://sayaratech.com", "color": "#00BFA6", "logo": "assets/logos/sayaratech.png", "keywords": ["سيارتك", "سيارة تك", "sayara", "غسيل", "زيت"]},
   {"id": "zid", "name": "زد", "nameEn": "Zid", "description": "منصة سعودية لإنشاء متجرك الإلكتروني وبدء البيع بسهولة", "categories": ["services"], "url": "https://zid.sa/ar/", "color": "#7C4DFF", "logo": "assets/logos/zid.png", "keywords": ["زد", "zid", "متجر الكتروني"]},
   {"id": "nice", "name": "نايس", "nameEn": "Nice", "description": "أثاث وديكور ومستلزمات المنزل والمطبخ", "categories": ["home"], "url": "https://www.nice.com.sa", "color": "#F7A21B", "logo": "assets/logos/nice.png", "monogram": "Nice", "keywords": ["نايس", "nice", "اثاث", "ديكور", "مطبخ"]},
-  {"id": "purenbio", "name": "بيورن بايو", "nameEn": "Purenbio", "description": "كود خصم حصري لمتجر Purenbio", "categories": [], "color": "#5E8C4A", "logo": "assets/logos/purenbio.png", "monogram": "PB", "keywords": ["purenbio", "بيورن", "fons", "splender"]}
+  {"id": "purenbio", "name": "بيورن بايو", "nameEn": "Pure n' Bio", "description": "صيدلية فرنسية عضوية: منتجات جمال وصحة طبيعية", "categories": ["beauty", "health"], "url": "https://purenbio.com/ar", "color": "#5E8C4A", "logo": "assets/logos/purenbio.png", "monogram": "PB", "keywords": ["purenbio", "pure n bio", "بيورن", "بيور ان بايو", "fons", "splender"]}
  ],
  "coupons": [
   {"id": "noon-fb64", "store": "noon", "code": "FB64", "kind": "exclusive", "title": "خصم حصري على طلباتك", "primary": true, "trending": true},
