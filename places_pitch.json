@@ -1,6 +1,6 @@
 {
- "version": 202611242236,
- "generatedAt": "2026-11-24T19:36:41Z",
+ "version": 202612020043,
+ "generatedAt": "2026-12-01T21:43:45Z",
  "category": "pitch",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -401,7 +401,7 @@
   {"n":"ملعب نادي الاتفاق","c":"centre","lat":26.3508,"lng":50.18131,"city":"dammam"},
   {"n":"ملعب أرامكو","c":"centre","lat":26.36532,"lng":50.18071,"city":"dammam"},
   {"n":"مدينة الأمير سعود بن جلوي الرياضية","c":"centre","lat":26.37012,"lng":50.20438,"city":"dammam"},
-  {"n":"Mahara Karting","c":"centre","lat":26.38638,"lng":50.12624,"city":"dammam","t":"0596666038"},
+  {"n":"Mahara Karting","c":"centre","lat":26.38638,"lng":50.12624,"city":"dammam"},
   {"n":"مركز رياضي","c":"centre","lat":26.39825,"lng":50.19471,"city":"dammam"},
   {"n":"S5 Sports Hall 2","c":"centre","lat":26.39872,"lng":50.19458,"city":"dammam"},
   {"n":"مركز رياضي","c":"centre","lat":26.39909,"lng":50.19441,"city":"dammam"},
@@ -922,7 +922,7 @@
   {"n":"مركز رياضي","c":"centre","lat":21.56707,"lng":39.17535,"city":"jeddah"},
   {"n":"Billiardo Champions - بلياردو الأبطال","c":"centre","lat":21.58026,"lng":39.1651,"city":"jeddah","h":"Mo-Su 17:00-07:00"},
   {"n":"Fitness Time","c":"centre","lat":21.58575,"lng":39.16127,"city":"jeddah"},
-  {"n":"Hadaf Academy - اكاديمية هدف","c":"centre","lat":21.59016,"lng":39.17265,"city":"jeddah","t":"+966 054 967 2215"},
+  {"n":"Hadaf Academy - اكاديمية هدف","c":"centre","lat":21.59016,"lng":39.17265,"city":"jeddah"},
   {"n":"Jay Fitness Studio","c":"centre","lat":21.7014,"lng":39.10451,"city":"jeddah"},
   {"n":"FITNESS TIME","c":"centre","lat":21.76164,"lng":39.14071,"city":"jeddah"},
   {"n":"مدينة الملك عبدالله الرياضية","c":"centre","lat":21.76322,"lng":39.16427,"city":"jeddah"},
