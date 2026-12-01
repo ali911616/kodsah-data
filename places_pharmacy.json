@@ -1,6 +1,6 @@
 {
- "version": 202611252009,
- "generatedAt": "2026-11-24T14:06:12Z",
+ "version": 202612011713,
+ "generatedAt": "2026-12-01T14:13:51Z",
  "category": "pharmacy",
  "attribution": "المواقع من مواقع السلاسل الرسمية ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -2420,7 +2420,7 @@
   {"c":"mujtama","d":"العزيزية","lat":21.27671,"lng":40.41115,"city":"taif","h":"12:29 AM - 3:30 AM","o":1},
   {"c":"mujtama","d":"البيعة","lat":21.2806,"lng":40.44062,"city":"taif","h":"12:29 AM - 12:16 AM","o":1},
   {"c":"mujtama","d":"السرور","lat":21.28455,"lng":40.44342,"city":"taif","h":"12:29 AM - 12:16 AM","o":1},
-  {"c":"mujtama","d":"جبرة","lat":21.29806,"lng":40.42764,"city":"taif","h":"24/7","o":1},
+  {"c":"mujtama","d":"جبرة","lat":21.29806,"lng":40.42764,"city":"taif","h":"24/7","t":"+966920008144","o":1},
   {"c":"mujtama","d":"الحلقة الشرقية","lat":21.33842,"lng":40.45563,"city":"taif","h":"3:00 AM - 3:00 AM","o":1},
   {"c":"mujtama","d":"الحلقة الشرقية","lat":21.34491,"lng":40.45554,"city":"taif","h":"3:00 AM - 0","o":1},
   {"c":"mujtama","d":"القيم","lat":21.34944,"lng":40.4307,"city":"taif","h":"3:00 AM - 3:00 AM","o":1},

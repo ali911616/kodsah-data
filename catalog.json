@@ -83,7 +83,6 @@
   {"id": "purenbio-pnp306", "store": "purenbio", "code": "PNP306", "kind": "exclusive", "title": "خصم حصري على طلبك", "primary": true}
  ],
  "banners": [
-  {"id": "white-friday", "expiresAt": "2026-11-30", "badge": "لفترة محدودة", "title": "جهّز أكوادك\nللجمعة البيضاء", "subtitle": "نون ونمشي وآي هيرب وغيرها", "cta": "تصفّح الأكواد", "colors": ["#E9D29A", "#0E0D0B"], "target": "list:trending"},
   {"id": "noon-fb64", "badge": "كود حصري", "title": "كود نون الحصري", "subtitle": "استخدم كود FB64 على طلبك", "cta": "انسخ الكود", "colors": ["#FEEE00", "#0E0D0B"], "target": "coupon:noon-fb64"},
   {"id": "iherb-nll9977", "badge": "كود حصري", "title": "آي هيرب بخصم حصري", "subtitle": "استخدم كود NLL9977 على طلبك", "cta": "انسخ الكود", "colors": ["#5FAE34", "#0E0D0B"], "target": "coupon:iherb-nll9977"},
   {"id": "toyou-delivery", "badge": "توصيل مجاني", "title": "توصيل مجاني مع تويو", "subtitle": "كود DEAL7 والتوصيل علينا", "cta": "انسخ الكود", "colors": ["#1E90FF", "#0E0D0B"], "target": "coupon:toyou-deal7"},
