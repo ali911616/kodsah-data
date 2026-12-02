@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updatedAt": "2026-12-02",
  "categories": [
   {"id": "marketplace", "name": "تسوّق شامل", "icon": "shopping_bag", "color": "#F59E0B"},
@@ -72,6 +72,7 @@
   {"id": "namshi-aa123", "store": "namshi", "code": "AA123", "kind": "exclusive", "title": "جرّبه إذا ما اشتغل الأساسي"},
   {"id": "namshi-zzz1", "store": "namshi", "code": "ZZZ1", "kind": "exclusive", "title": "جرّبه إذا ما اشتغل الأساسي"},
   {"id": "niceone-ex5", "store": "niceone", "code": "EX5", "kind": "exclusive", "title": "خصم حصري على المكياج والعطور", "primary": true, "trending": true},
+  {"id": "niceone-shop10", "store": "niceone", "code": "SHOP10", "kind": "exclusive", "title": "جرّبه إذا ما اشتغل الأساسي"},
   {"id": "styli-zor", "store": "styli", "code": "ZOR", "kind": "exclusive", "title": "خصم حصري على أحدث الأزياء", "primary": true},
   {"id": "styli-zzx", "store": "styli", "code": "ZZX", "kind": "exclusive", "title": "جرّبه إذا ما اشتغل الأساسي"},
   {"id": "eyewa-aaas", "store": "eyewa", "code": "AAAS", "kind": "exclusive", "title": "خصم حصري على النظارات والعدسات", "primary": true, "trending": true},
