@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updatedAt": "2026-12-02",
  "categories": [
   {"id": "marketplace", "name": "تسوّق شامل", "icon": "shopping_bag", "color": "#F59E0B"},
