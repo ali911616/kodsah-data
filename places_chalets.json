@@ -1,6 +1,6 @@
 {
- "version": 202611271601,
- "generatedAt": "2026-11-27T13:01:08Z",
+ "version": 202612040756,
+ "generatedAt": "2026-12-04T04:56:15Z",
  "category": "chalets",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -264,6 +264,7 @@
   {"n":"شاليهات البدرية","lat":21.46389,"lng":40.47911,"city":"taif"},
   {"n":"استراحة راما","lat":21.46665,"lng":40.48648,"city":"taif"},
   {"n":"استراحة رويال","lat":21.46746,"lng":40.47612,"city":"taif"},
+  {"n":"كوخ المعلق","lat":25.83503,"lng":44.21019,"city":"unaizah","h":"24/7"},
   {"n":"شاليهات بوليفارد","lat":25.83782,"lng":44.22727,"city":"unaizah"},
   {"n":"حائط الفهد","lat":25.85919,"lng":44.22955,"city":"unaizah"},
   {"n":"شاليه السعد هاوس","lat":26.03617,"lng":43.96831,"city":"unaizah"},

@@ -1,10 +1,10 @@
 {
- "version": 202611271601,
- "generatedAt": "2026-11-27T13:01:08Z",
+ "version": 202612040756,
+ "generatedAt": "2026-12-04T04:56:15Z",
  "category": "clothes",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
-  {"id":"general","name":"ملابس عامة","logo":null,"count":593},
+  {"id":"general","name":"ملابس عامة","logo":null,"count":594},
   {"id":"abayas","name":"العبايات","logo":null,"count":11},
   {"id":"children","name":"ملابس الأطفال","logo":null,"count":4}
  ],
@@ -85,6 +85,7 @@
   {"n":"هوم ليت لملابس الأطفال","c":"children","lat":21.61984,"lng":39.13576,"city":"jeddah","h":"Mo-Su 17:00-23:00"},
   {"n":"ردتاغ","c":"general","lat":21.43975,"lng":39.27907,"city":"jeddah","h":"Fr 14:00-24:00; Mo-Th,Sa-Su 09:30-24:00","t":"+966 800 304 3113"},
   {"n":"نسيج للزي الموحد والثياب الرجالية","c":"general","lat":21.46889,"lng":39.18643,"city":"jeddah"},
+  {"n":"مركز الشامل للملابس","c":"general","lat":21.47714,"lng":39.22182,"city":"jeddah","h":"Sa-Th 08:00-00:00; Fr 15:00-00:00","t":"+966920001225"},
   {"n":"Odin Menswear Solution","c":"general","lat":21.48254,"lng":39.18302,"city":"jeddah"},
   {"n":"شماغ كاستل - CASTLE SHEMAGH","c":"general","lat":21.48254,"lng":39.19027,"city":"jeddah","h":"24/7","t":"+966920008940"},
   {"n":"ردتاغ","c":"general","lat":21.48305,"lng":39.24187,"city":"jeddah","h":"Fr 14:00-24:00; Mo-Th,Sa-Su 09:30-24:00","t":"+966 800 304 3113"},

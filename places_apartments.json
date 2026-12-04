@@ -1,6 +1,6 @@
 {
- "version": 202611271601,
- "generatedAt": "2026-11-27T13:01:08Z",
+ "version": 202612040756,
+ "generatedAt": "2026-12-04T04:56:15Z",
  "category": "apartments",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -237,13 +237,12 @@
   {"n":"Mövenpick Hotel and Residences Riyadh","lat":24.76399,"lng":46.65314,"city":"riyadh"},
   {"n":"فندق وريزيدنس موفنبيك الرياض","lat":24.76449,"lng":46.65354,"city":"riyadh"},
   {"n":"درر السحاب للشقق المفروشة","lat":24.76467,"lng":46.76586,"city":"riyadh","h":"24/7","t":"+96611 248 6363"},
-  {"n":"DoubleTree by Hilton Riyadh Financial District Hotel & Suites","lat":24.76487,"lng":46.65474,"city":"riyadh","t":"+966 11 505 1020"},
+  {"n":"DoubleTree by Hilton Riyadh Financial District Hotel & Suites","lat":24.76469,"lng":46.65477,"city":"riyadh","t":"+966 11 505 1020"},
   {"n":"Pai vhugs","lat":24.76498,"lng":46.7982,"city":"riyadh"},
   {"n":"الماجدية61","lat":24.77178,"lng":46.69535,"city":"riyadh"},
   {"lat":24.77398,"lng":46.79178,"city":"riyadh"},
   {"n":"Hilton Riyadh Hotel & Residences","lat":24.7852,"lng":46.72819,"city":"riyadh","t":"+966-11-2346666"},
   {"n":"شقة بلودان","lat":24.78525,"lng":46.87286,"city":"riyadh"},
-  {"n":"المنزل","lat":24.79261,"lng":46.87508,"city":"riyadh"},
   {"n":"شقق لؤلؤة أشبيلية 3","lat":24.7927,"lng":46.79552,"city":"riyadh","h":"24/7"},
   {"n":"شقق روفان","lat":24.79455,"lng":46.73499,"city":"riyadh"},
   {"n":"أجنحة اسوار الفندقية-قرطبة","lat":24.796,"lng":46.7289,"city":"riyadh"},

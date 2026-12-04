@@ -1,6 +1,6 @@
 {
-  "version": 202612030557,
-  "generatedAt": "2026-12-03T02:57:59Z",
+  "version": 202612040756,
+  "generatedAt": "2026-12-04T04:56:14Z",
   "attribution": "مواقع بعض الفروع من خرائط OpenStreetMap ©",
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -2566,7 +2566,6 @@
     {"chain":"united","name":"حي الجامعة","city":"نجران","lat":17.64404,"lng":44.47337,"source":"official"},
     {"chain":"united","name":"حي السيميري","city":"ينبع","lat":24.01448,"lng":38.21517,"source":"official"},
     {"chain":"united","name":"حي الربيع","city":"ينبع","lat":24.07417,"lng":38.10446,"source":"official"},
-    {"chain":"whites","name":"ثغر بلازا الدرعية","city":null,"lat":24.45099,"lng":46.35031,"source":"official"},
     {"chain":"whites","name":"رافالا بلازا","city":"أبها","lat":18.22831,"lng":42.5445,"source":"official"},
     {"chain":"whites","name":"Rashid Mall","city":"أبها","lat":18.23789,"lng":42.58052,"source":"official"},
     {"chain":"whites","name":"لافاندا بارك","city":"أبها","lat":18.24037,"lng":42.60352,"source":"official"},
@@ -2617,6 +2616,7 @@
     {"chain":"whites","name":"حياة مول","city":"الرياض","lat":24.74319,"lng":46.68006,"source":"official"},
     {"chain":"whites","name":"الرياض جاليري مول","city":"الرياض","lat":24.74391,"lng":46.65787,"source":"official"},
     {"chain":"whites","name":"Othaim Mall Khurais","city":"الرياض","lat":24.75112,"lng":46.82215,"source":"official"},
+    {"chain":"whites","name":"ثغر بلازا الدرعية","city":"الرياض","lat":24.7528,"lng":46.58408,"source":"official"},
     {"chain":"whites","name":"الرياض بارك مول","city":"الرياض","lat":24.75531,"lng":46.62735,"source":"official"},
     {"chain":"whites","name":"Whites Riyadh Park 2","city":"الرياض","lat":24.75618,"lng":46.63106,"source":"official"},
     {"chain":"whites","name":"المدينه الماليه","city":"الرياض","lat":24.76211,"lng":46.63899,"source":"official"},
