@@ -1,6 +1,6 @@
 {
- "version": 202611271601,
- "generatedAt": "2026-11-27T13:01:08Z",
+ "version": 202612051538,
+ "generatedAt": "2026-12-05T12:38:54Z",
  "category": "laundry",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -94,7 +94,6 @@
   {"n":"مغاسل د. كلين","lat":24.44922,"lng":39.61939,"city":"madinah"},
   {"n":"مغسلة العلالي","lat":24.4501,"lng":39.62094,"city":"madinah"},
   {"n":"مغاسل الخير والبركة لغسيل الملابس","lat":24.46708,"lng":39.64156,"city":"madinah"},
-  {"lat":24.47918,"lng":39.55722,"city":"madinah"},
   {"n":"Al Bashair Laundry","lat":21.38795,"lng":39.88012,"city":"makkah"},
   {"n":"Al Amin Laundry","lat":21.38829,"lng":39.87847,"city":"makkah"},
   {"lat":21.39198,"lng":39.88109,"city":"makkah"},

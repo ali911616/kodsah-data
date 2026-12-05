@@ -1,6 +1,6 @@
 {
- "version": 202611271601,
- "generatedAt": "2026-11-27T13:01:08Z",
+ "version": 202612051538,
+ "generatedAt": "2026-12-05T12:38:54Z",
  "category": "mobile",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -54,7 +54,6 @@
   {"n":"التكنولوجيا الحديثة للإتصالات","lat":24.45549,"lng":39.61765,"city":"madinah"},
   {"n":"الحداد للإتصالات","lat":24.45892,"lng":39.64043,"city":"madinah"},
   {"lat":24.47198,"lng":39.60904,"city":"madinah"},
-  {"lat":24.47895,"lng":39.55724,"city":"madinah"},
   {"c":"mobily","lat":21.41169,"lng":39.8662,"city":"makkah"},
   {"c":"mobily","lat":21.42116,"lng":39.82286,"city":"makkah"},
   {"c":"stc","lat":21.42089,"lng":39.82296,"city":"makkah"},
