@@ -1,6 +1,6 @@
 {
-  "version": 202612051538,
-  "generatedAt": "2026-12-05T12:38:52Z",
+  "version": 202612061556,
+  "generatedAt": "2026-12-06T12:56:04Z",
   "attribution": "مواقع بعض الفروع من خرائط OpenStreetMap ©",
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
