@@ -1,6 +1,6 @@
 {
- "version": 202612020043,
- "generatedAt": "2026-12-01T21:43:45Z",
+ "version": 202612092007,
+ "generatedAt": "2026-12-09T17:07:38Z",
  "category": "salon_women",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -29,7 +29,7 @@
   {"n":"الجوهي العالميه","lat":21.5442,"lng":39.19635,"city":"jeddah"},
   {"n":"العمودي مسنلزمات التجميل","lat":21.54422,"lng":39.1964,"city":"jeddah"},
   {"n":"سحر الارجان","lat":21.54441,"lng":39.19633,"city":"jeddah"},
-  {"n":"Rubi Beauty Salon زينة روبي للتزيين النسائي","lat":21.55799,"lng":39.20601,"city":"jeddah","h":"Mo-Su 15:00 pm -23:30 pm"},
+  {"n":"Rubi Beauty Salon زينة روبي للتزيين النسائي","lat":21.55799,"lng":39.20601,"city":"jeddah","h":"Mo-Su 15:00-23:30"},
   {"n":"Jeddah home","lat":21.56238,"lng":39.20623,"city":"jeddah"},
   {"lat":21.56853,"lng":39.1099,"city":"jeddah"},
   {"lat":21.58482,"lng":39.21695,"city":"jeddah"},

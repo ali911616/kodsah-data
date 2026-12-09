@@ -1,32 +1,32 @@
 {
- "alwafa-4516": {
-  "bytes": 126223,
+ "alwafa-4532": {
+  "bytes": 122183,
   "h": 680,
-  "p1": "alwafa-4516.5f2bd48d9c.jpg",
+  "p1": "alwafa-4532.6bab5494cb.jpg",
   "w": 480
  },
- "alwafa-4519": {
-  "bytes": 127128,
-  "h": 680,
-  "p1": "alwafa-4519.19032a15bb.jpg",
+ "alwafa-4537": {
+  "bytes": 123724,
+  "h": 679,
+  "p1": "alwafa-4537.944ca8924c.jpg",
   "w": 480
  },
- "alwafa-4521": {
-  "bytes": 125049,
+ "alwafa-4538": {
+  "bytes": 126054,
   "h": 680,
-  "p1": "alwafa-4521.1b00cb6cdf.jpg",
+  "p1": "alwafa-4538.c93ec99523.jpg",
   "w": 480
  },
- "bindawood-130-1796196650": {
-  "bytes": 91289,
+ "bindawood-130-1796797717": {
+  "bytes": 88950,
   "h": 641,
-  "p1": "bindawood-130-1796196650.28b705f7ed.jpg",
+  "p1": "bindawood-130-1796797717.1088f7f8e8.jpg",
   "w": 480
  },
- "bindawood-132-1796196640": {
-  "bytes": 91673,
+ "bindawood-132-1796797694": {
+  "bytes": 89616,
   "h": 641,
-  "p1": "bindawood-132-1796196640.3cfec5568a.jpg",
+  "p1": "bindawood-132-1796797694.409524ec20.jpg",
   "w": 480
  },
  "bindawood-2-1796196690": {
@@ -35,16 +35,16 @@
   "p1": "bindawood-2-1796196690.c6256ccfdb.jpg",
   "w": 480
  },
- "bindawood-213-1796196659": {
-  "bytes": 94318,
+ "bindawood-213-1796797728": {
+  "bytes": 89802,
   "h": 641,
-  "p1": "bindawood-213-1796196659.8059b8e0f1.jpg",
+  "p1": "bindawood-213-1796797728.821e30b6e1.jpg",
   "w": 480
  },
- "bindawood-262-1796196691": {
-  "bytes": 94318,
+ "bindawood-262-1796797778": {
+  "bytes": 89802,
   "h": 641,
-  "p1": "bindawood-262-1796196691.8059b8e0f1.jpg",
+  "p1": "bindawood-262-1796797778.821e30b6e1.jpg",
   "w": 480
  },
  "bindawood-85-1796196703": {
@@ -65,34 +65,34 @@
   "p1": "danube-145-1796196486.cc98b36f07.jpg",
   "w": 480
  },
- "danube-162-1796196224": {
-  "bytes": 96066,
+ "danube-162-1796797505": {
+  "bytes": 96777,
   "h": 680,
-  "p1": "danube-162-1796196224.507a23beb4.jpg",
+  "p1": "danube-162-1796797505.05f6076487.jpg",
   "w": 480
  },
- "danube-163-1796196243": {
-  "bytes": 95705,
+ "danube-163-1796797520": {
+  "bytes": 97886,
   "h": 680,
-  "p1": "danube-163-1796196243.2d8c9e4074.jpg",
+  "p1": "danube-163-1796797520.0380b89c58.jpg",
   "w": 480
  },
- "danube-164-1796196208": {
-  "bytes": 94771,
+ "danube-164-1796797499": {
+  "bytes": 96299,
   "h": 680,
-  "p1": "danube-164-1796196208.e646e5f258.jpg",
+  "p1": "danube-164-1796797499.1f56e44ef8.jpg",
   "w": 480
  },
- "danube-165-1796196234": {
-  "bytes": 95076,
+ "danube-165-1796797511": {
+  "bytes": 95986,
   "h": 680,
-  "p1": "danube-165-1796196234.96276711cc.jpg",
+  "p1": "danube-165-1796797511.1fc18d12bd.jpg",
   "w": 480
  },
- "danube-166-1796196193": {
-  "bytes": 92584,
+ "danube-166-1796797495": {
+  "bytes": 97900,
   "h": 680,
-  "p1": "danube-166-1796196193.fabc770d98.jpg",
+  "p1": "danube-166-1796797495.655688093d.jpg",
   "w": 480
  },
  "danube-2-1796196490": {
@@ -143,22 +143,22 @@
   "p1": "farm-748email-monday-20261207.90fb5d4940.jpg",
   "w": 480
  },
- "lulu-central-00253957733293c70532a-20261202": {
-  "bytes": 44918,
-  "h": 398,
-  "p1": "lulu-central-00253957733293c70532a-20261202.db0bc28e49.jpg",
-  "w": 300
- },
- "lulu-eastern-0025395776206a4771035-20261202": {
-  "bytes": 44562,
-  "h": 398,
-  "p1": "lulu-eastern-0025395776206a4771035-20261202.c22f987f30.jpg",
-  "w": 300
- },
- "lulu-western-002539577f8d166055996-20261202": {
-  "bytes": 44576,
+ "lulu-central-00253957733293c70532a-20261208": {
+  "bytes": 49245,
   "h": 397,
-  "p1": "lulu-western-002539577f8d166055996-20261202.5a9aca2e4b.jpg",
+  "p1": "lulu-central-00253957733293c70532a-20261208.6fd12c070f.jpg",
+  "w": 300
+ },
+ "lulu-eastern-0025395776206a4771035-20261208": {
+  "bytes": 48348,
+  "h": 398,
+  "p1": "lulu-eastern-0025395776206a4771035-20261208.186e49a71d.jpg",
+  "w": 300
+ },
+ "lulu-western-002539577f8d166055996-20261208": {
+  "bytes": 48206,
+  "h": 398,
+  "p1": "lulu-western-002539577f8d166055996-20261208.429a93c920.jpg",
   "w": 300
  },
  "nahdi-beauty-flyer-a0fc24dd": {
@@ -185,30 +185,6 @@
   "p1": "nahdi-wellness-flyer-25eda6dd.363e70317b.jpg",
   "w": 480
  },
- "nesto-46504": {
-  "bytes": 106474,
-  "h": 665,
-  "p1": "nesto-46504.056292e0f9.jpg",
-  "w": 480
- },
- "nesto-46507": {
-  "bytes": 106280,
-  "h": 665,
-  "p1": "nesto-46507.a1d8a23a7c.jpg",
-  "w": 480
- },
- "nesto-46732": {
-  "bytes": 96480,
-  "h": 665,
-  "p1": "nesto-46732.e4f363afa8.jpg",
-  "w": 480
- },
- "nesto-46737": {
-  "bytes": 103467,
-  "h": 665,
-  "p1": "nesto-46737.86c7e502f6.jpg",
-  "w": 480
- },
  "nesto-46813": {
   "bytes": 113447,
   "h": 665,
@@ -227,46 +203,46 @@
   "p1": "noori-20261207.04ba58e306.jpg",
   "w": 480
  },
- "othaim-5bcoug824yok37xvt3m8vk-704": {
-  "bytes": 96020,
+ "othaim-5bcoug824yok37xvt3m8vk-711": {
+  "bytes": 94915,
   "h": 629,
-  "p1": "othaim-5bcoug824yok37xvt3m8vk-704.5b48f5356a.jpg",
+  "p1": "othaim-5bcoug824yok37xvt3m8vk-711.fddc6b5ca6.jpg",
   "w": 480
  },
- "othaim-6ncp2ahldlcpq7oojcszfk-711": {
-  "bytes": 96637,
+ "othaim-6ncp2ahldlcpq7oojcszfk-722": {
+  "bytes": 98625,
   "h": 629,
-  "p1": "othaim-6ncp2ahldlcpq7oojcszfk-711.d748c87f4d.jpg",
+  "p1": "othaim-6ncp2ahldlcpq7oojcszfk-722.5282a4c5c7.jpg",
   "w": 480
  },
- "panda-h9f6mmcrzp-20261201": {
-  "bytes": 83700,
+ "panda-h9f6mmcrzp-20261208": {
+  "bytes": 95152,
   "h": 629,
-  "p1": "panda-h9f6mmcrzp-20261201.1f30d1e5f9.jpg",
+  "p1": "panda-h9f6mmcrzp-20261208.db3509c1e8.jpg",
   "w": 480
  },
- "tamimi-42-20261201": {
-  "bytes": 65766,
+ "tamimi-42-20261209": {
+  "bytes": 76126,
   "h": 660,
-  "p1": "tamimi-42-20261201.5145c195ef.jpg",
+  "p1": "tamimi-42-20261209.dd9e0c39b5.jpg",
   "w": 480
  },
- "tamimi-60-20261201": {
+ "tamimi-60-20261209": {
   "bytes": 67338,
   "h": 660,
-  "p1": "tamimi-60-20261201.f1d0db1bb6.jpg",
+  "p1": "tamimi-60-20261209.f1d0db1bb6.jpg",
   "w": 480
  },
- "tamimi-71-20261201": {
-  "bytes": 93213,
+ "tamimi-71-20261209": {
+  "bytes": 92272,
   "h": 660,
-  "p1": "tamimi-71-20261201.83ba526d4f.jpg",
+  "p1": "tamimi-71-20261209.73e548b55a.jpg",
   "w": 480
  },
- "tamimi-84-20261201": {
-  "bytes": 60274,
+ "tamimi-84-20261209": {
+  "bytes": 62487,
   "h": 660,
-  "p1": "tamimi-84-20261201.962ec538ef.jpg",
+  "p1": "tamimi-84-20261209.00b8e4e61d.jpg",
   "w": 480
  },
  "tamimi-92-20261125": {
@@ -275,10 +251,10 @@
   "p1": "tamimi-92-20261125.84e39e7e51.jpg",
   "w": 480
  },
- "tamimi-weekly-wk-49-sa26": {
-  "bytes": 79712,
+ "tamimi-weekly-wk-50-sa26": {
+  "bytes": 85379,
   "h": 661,
-  "p1": "tamimi-weekly-wk-49-sa26.363bbe672c.jpg",
+  "p1": "tamimi-weekly-wk-50-sa26.66a8e2988f.jpg",
   "w": 480
  },
  "united-1hn2jjho7k-20261120": {
