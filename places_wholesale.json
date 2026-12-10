@@ -1,6 +1,6 @@
 {
- "version": 202612030558,
- "generatedAt": "2026-12-03T02:58:00Z",
+ "version": 202612102223,
+ "generatedAt": "2026-12-10T19:23:36Z",
  "category": "wholesale",
  "attribution": "المواقع من مواقع السلاسل الرسمية ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -8,7 +8,7 @@
   {"id":"wholesale","name":"محلات الجملة","logo":null,"count":20},
   {"id":"othaim","name":"العثيم للجملة","logo":null,"count":15},
   {"id":"livestock","name":"الماشية","logo":null,"count":13},
-  {"id":"dates","name":"التمور","logo":null,"count":5},
+  {"id":"dates","name":"التمور","logo":null,"count":4},
   {"id":"fish","name":"السمك","logo":null,"count":4},
   {"id":"haraj","name":"الحراج","logo":null,"count":4}
  ],
@@ -36,7 +36,6 @@
   {"c":"othaim","d":"طريق المدينة العسكرية مع شارع الدمام","lat":18.28985,"lng":42.72877,"city":"khamis","o":1},
   {"c":"othaim","d":"الخرج شارع الملك فهد تقاطع شارع سعد بن معاذ شارع فرعي","lat":24.151,"lng":47.31514,"city":"kharj","o":1},
   {"n":"محل جملة","c":"wholesale","lat":26.3047,"lng":50.22224,"city":"khobar"},
-  {"n":"Dates Market Madinah","c":"dates","lat":24.46369,"lng":39.60828,"city":"madinah"},
   {"n":"سوق قربان للسمك","c":"fish","lat":24.45913,"lng":39.61151,"city":"madinah"},
   {"n":"اسواق العثيم","c":"othaim","lat":25.6108,"lng":45.5868,"city":"majmaah"},
   {"n":"سوق التمور","c":"dates","lat":21.37036,"lng":39.80594,"city":"makkah"},
