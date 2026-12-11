@@ -1,6 +1,6 @@
 {
- "version": 202612040756,
- "generatedAt": "2026-12-04T04:56:15Z",
+ "version": 202612112345,
+ "generatedAt": "2026-12-11T20:45:05Z",
  "category": "books",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -24,6 +24,7 @@
   {"c":"jarir","lat":26.45839,"lng":50.09309,"city":"dammam","h":"Mo-Th, Sa, Su 09:00-23:00; Fr 16:00-23:00","t":"+966 9200 00089"},
   {"n":"قرطاسية ابن سينا","lat":26.33815,"lng":50.16556,"city":"dammam","h":"07:00-11:00,16:00-22:00"},
   {"n":"قرطاسية واحة المعرفة","lat":26.36607,"lng":50.07067,"city":"dammam"},
+  {"n":"قرطاسية بوارق الخليج","lat":26.38469,"lng":50.05887,"city":"dammam"},
   {"n":"مكتبة ريشة ومحبرة","lat":26.39804,"lng":50.06674,"city":"dammam"},
   {"n":"مكتبة اليوم","lat":26.40201,"lng":50.03515,"city":"dammam"},
   {"c":"jarir","lat":28.40033,"lng":45.96479,"city":"hafr","h":"09:00-23:00; Fr 14:00-23:00","t":"+966920000089"},
@@ -73,7 +74,6 @@
   {"n":"Al Intesar for Islamic Recordings","lat":24.46605,"lng":39.60597,"city":"madinah"},
   {"n":"مكتبه دار الزمان","lat":24.47025,"lng":39.56221,"city":"madinah"},
   {"n":"Dar Al Zaman Bookshop","lat":24.47139,"lng":39.6129,"city":"madinah"},
-  {"lat":24.47876,"lng":39.55723,"city":"madinah"},
   {"n":"Al Rushd Bookstore","lat":24.48097,"lng":39.61471,"city":"madinah"},
   {"n":"Dar Alzaman Book store","lat":24.48315,"lng":39.61504,"city":"madinah"},
   {"n":"مكتبة دار الزمان Daralzaman","lat":24.48597,"lng":39.63346,"city":"madinah"},
