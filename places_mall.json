@@ -1,6 +1,6 @@
 {
- "version": 202612051538,
- "generatedAt": "2026-12-05T12:38:54Z",
+ "version": 202612122226,
+ "generatedAt": "2026-12-12T19:26:13Z",
  "category": "mall",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -264,11 +264,8 @@
   {"n":"Al Khaima Shopping Center","lat":24.72426,"lng":46.77488,"city":"riyadh"},
   {"n":"المنار مول","lat":24.72528,"lng":46.81447,"city":"riyadh"},
   {"n":"ذا اسبلاناد","lat":24.72617,"lng":46.64277,"city":"riyadh"},
-  {"lat":24.73107,"lng":46.6475,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
-  {"lat":24.7313,"lng":46.64933,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
-  {"lat":24.73155,"lng":46.64735,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
-  {"lat":24.73174,"lng":46.64782,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
-  {"lat":24.73222,"lng":46.64885,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
+  {"lat":24.73132,"lng":46.64803,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
+  {"n":"ذا زون","lat":24.73141,"lng":46.64819,"city":"riyadh","h":"Mo-Su 06:00-22:00"},
   {"n":"Riyadh Mall","lat":24.7373,"lng":46.7837,"city":"riyadh"},
   {"n":"U Walk","lat":24.73804,"lng":46.62882,"city":"riyadh"},
   {"n":"خريص مول khurais mall","lat":24.73813,"lng":46.79759,"city":"riyadh"},

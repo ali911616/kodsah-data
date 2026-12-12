@@ -1,6 +1,6 @@
 {
- "version": 202612051538,
- "generatedAt": "2026-12-05T12:38:54Z",
+ "version": 202612122226,
+ "generatedAt": "2026-12-12T19:26:13Z",
  "category": "laundry",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -189,7 +189,6 @@
   {"lat":22.28715,"lng":39.1141},
   {"n":"Central Laundry Depot","lat":22.30764,"lng":39.12083},
   {"lat":22.31507,"lng":39.10435},
-  {"n":"كنز","lat":22.41935,"lng":42.73908},
   {"lat":24.5533,"lng":50.8907},
   {"lat":25.03124,"lng":37.25926},
   {"lat":26.06065,"lng":42.66041},
