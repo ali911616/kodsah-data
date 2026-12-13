@@ -41,24 +41,6 @@
   "p1": "alamer-01-07-1448-20261210.4540dc0aa0.jpg",
   "w": 480
  },
- "alghoneim-weekly-promotion-20261206011117622-20261205": {
-  "bytes": 103343,
-  "h": 679,
-  "p1": "alghoneim-weekly-promotion-20261206011117622-20261205.56aac576a4.jpg",
-  "w": 480
- },
- "alwafa-4532": {
-  "bytes": 122183,
-  "h": 680,
-  "p1": "alwafa-4532.6bab5494cb.jpg",
-  "w": 480
- },
- "alwafa-4537": {
-  "bytes": 123724,
-  "h": 679,
-  "p1": "alwafa-4537.944ca8924c.jpg",
-  "w": 480
- },
  "alwafa-4538": {
   "bytes": 126054,
   "h": 680,
@@ -365,6 +347,30 @@
   "p1": "nesto-46825.00f8a964a3.jpg",
   "w": 480
  },
+ "nesto-46974": {
+  "bytes": 100446,
+  "h": 665,
+  "p1": "nesto-46974.f97a4e75a2.jpg",
+  "w": 480
+ },
+ "nesto-46978": {
+  "bytes": 99699,
+  "h": 665,
+  "p1": "nesto-46978.286f144961.jpg",
+  "w": 480
+ },
+ "nesto-46980": {
+  "bytes": 101104,
+  "h": 665,
+  "p1": "nesto-46980.6e0973bc4d.jpg",
+  "w": 480
+ },
+ "nesto-46983": {
+  "bytes": 108605,
+  "h": 665,
+  "p1": "nesto-46983.d3c022a17c.jpg",
+  "w": 480
+ },
  "nokhba-offers-20261130": {
   "bytes": 94924,
   "h": 664,
@@ -435,12 +441,6 @@
   "bytes": 64033,
   "h": 679,
   "p1": "united-1n56jmcvxn-20261210.297a1f8d2e.jpg",
-  "w": 480
- },
- "united-vzcakntbdc-20261210": {
-  "bytes": 63639,
-  "h": 679,
-  "p1": "united-vzcakntbdc-20261210.6ee635bca3.jpg",
   "w": 480
  }
 }
