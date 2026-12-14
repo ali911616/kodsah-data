@@ -41,6 +41,12 @@
   "p1": "alamer-01-07-1448-20261210.4540dc0aa0.jpg",
   "w": 480
  },
+ "alghoneim-weekly-flyer-20261214005958062-20261213": {
+  "bytes": 108400,
+  "h": 679,
+  "p1": "alghoneim-weekly-flyer-20261214005958062-20261213.0f3545ab2f.jpg",
+  "w": 480
+ },
  "alwafa-4538": {
   "bytes": 126054,
   "h": 680,
@@ -89,12 +95,6 @@
   "p1": "cityflower-17348.d0a2233887.jpg",
   "w": 480
  },
- "cityflower-17351": {
-  "bytes": 120892,
-  "h": 679,
-  "p1": "cityflower-17351.47ba74b443.jpg",
-  "w": 480
- },
  "cityflower-17353": {
   "bytes": 126413,
   "h": 679,
@@ -111,42 +111,6 @@
   "bytes": 127816,
   "h": 679,
   "p1": "cityflower-17358.739d5a24e7.jpg",
-  "w": 480
- },
- "cityflower-17359": {
-  "bytes": 128708,
-  "h": 648,
-  "p1": "cityflower-17359.fde005e227.jpg",
-  "w": 480
- },
- "cityflower-17361": {
-  "bytes": 120124,
-  "h": 679,
-  "p1": "cityflower-17361.64a5396f29.jpg",
-  "w": 480
- },
- "cityflower-17363": {
-  "bytes": 119817,
-  "h": 679,
-  "p1": "cityflower-17363.0b12ee529c.jpg",
-  "w": 480
- },
- "cityflower-17365": {
-  "bytes": 122309,
-  "h": 679,
-  "p1": "cityflower-17365.66b5b83275.jpg",
-  "w": 480
- },
- "cityflower-17367": {
-  "bytes": 125277,
-  "h": 679,
-  "p1": "cityflower-17367.fdaeff0700.jpg",
-  "w": 480
- },
- "cityflower-17369": {
-  "bytes": 123639,
-  "h": 679,
-  "p1": "cityflower-17369.1fbecde636.jpg",
   "w": 480
  },
  "danube-139-1796196459": {
@@ -233,10 +197,10 @@
   "p1": "farm-256pdf-small-20261125.b96b3b2e2d.jpg",
   "w": 480
  },
- "farm-748email-monday-20261207": {
-  "bytes": 45684,
+ "farm-633email-monday-20261213": {
+  "bytes": 45648,
   "h": 272,
-  "p1": "farm-748email-monday-20261207.90fb5d4940.jpg",
+  "p1": "farm-633email-monday-20261213.c523431cb7.jpg",
   "w": 480
  },
  "lulu-central-00253957733293c70532a-20261208": {
@@ -257,10 +221,28 @@
   "p1": "lulu-western-002539577f8d166055996-20261208.429a93c920.jpg",
   "w": 300
  },
+ "muntazah-48-393605721f-20261214": {
+  "bytes": 56252,
+  "h": 854,
+  "p1": "muntazah-48-393605721f-20261214.9a4df8e2a3.jpg",
+  "w": 480
+ },
  "muntazah-flyer-48-a0f2ff24bb-20261209": {
   "bytes": 92367,
   "h": 850,
   "p1": "muntazah-flyer-48-a0f2ff24bb-20261209.f2cc536978.jpg",
+  "w": 480
+ },
+ "muntazah-fresh-m-t-49-copy-5fc8fc8332-20261214": {
+  "bytes": 75354,
+  "h": 850,
+  "p1": "muntazah-fresh-m-t-49-copy-5fc8fc8332-20261214.f6251189b7.jpg",
+  "w": 480
+ },
+ "muntazah-gro-49-2026-copy-312538339c-20261214": {
+  "bytes": 85482,
+  "h": 850,
+  "p1": "muntazah-gro-49-2026-copy-312538339c-20261214.0311715349.jpg",
   "w": 480
  },
  "nahdi-beauty-flyer-a0fc24dd": {
@@ -381,6 +363,12 @@
   "bytes": 101779,
   "h": 604,
   "p1": "noori-20261207.04ba58e306.jpg",
+  "w": 480
+ },
+ "othaim-4rthrdi9khffgc43nqwlhz-540": {
+  "bytes": 78281,
+  "h": 816,
+  "p1": "othaim-4rthrdi9khffgc43nqwlhz-540.a2ec768bc3.jpg",
   "w": 480
  },
  "othaim-5bcoug824yok37xvt3m8vk-711": {
