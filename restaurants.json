@@ -1,7 +1,7 @@
 {
- "version": 202612162030,
- "generatedAt": "2026-12-16T17:30:51Z",
- "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-16"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2026-12-16"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2026-12-16"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2026-12-16"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
+ "version": 202612180253,
+ "generatedAt": "2026-12-17T23:53:24Z",
+ "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-16"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2026-12-18"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2026-12-18"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2026-12-18"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
  "images": {"a": "https://images.deliveryhero.io/image/hungerstation/restaurant/logo_ar/", "b": "https://hungerstation.dhmedia.io/image/hungerstation/restaurant/logo_ar/", "c": "https://hungerstation.dhmedia.io/image/vg-profile/brandAsset/listing/me01-prd/", "d": "https://images.deliveryhero.io/image/vg-profile/brandAsset/listing/me01-prd/"},
  "chains": [
   {"name":"ماكدونالدز","kitchens":["مأكولات سريعة","ساندوتشات","حلى"],"logo":"b:3cb17168778e374e5586678a73a9047c.jpg","rating":4.1,"ratings":224348,"toyou":{"rating":4.2,"url":"https://toyou.io/ar/riyadh/burgers/mcdonalds-ksa/"}},
