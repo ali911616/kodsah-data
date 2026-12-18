@@ -1,6 +1,6 @@
 {
- "version": 202612171411,
- "generatedAt": "2026-12-17T11:11:00Z",
+ "version": 202612181508,
+ "generatedAt": "2026-12-18T12:08:07Z",
  "category": "bakery",
  "attribution": "المواقع من هنقرستيشن ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -391,6 +391,7 @@
   {"n":"مكس اند ماتش","d":"النهضة","lat":26.37806,"lng":50.14805,"city":"dammam","s":"hs","lg":"a:74f1ede95dce5421e77702ba80f585d5.jpeg"},
   {"n":"ويزو","d":"الصفا","lat":26.37948,"lng":50.19595,"city":"dammam","s":"hs","lg":"a:9e9b7dc144466d41f5a5de3f730de1ab.jpg"},
   {"n":"بابا خباز","d":"الأنوار","lat":26.37968,"lng":50.00347,"city":"dammam","s":"hs","lg":"a:8c61dcc9a8eec4d2d05aa9a6073729f8.jpg"},
+  {"n":"معجنات الشلال","lat":26.37977,"lng":50.0037,"city":"dammam","h":"Sa-Th 05:30-00:30; Fr 12:00-00:30; Fr 5:30-10:30","t":"9200 31988"},
   {"n":"كريسبي كريم","d":"الأنوار","lat":26.38015,"lng":50.01143,"city":"dammam","s":"hs","lg":"a:eb29956ac0580d96b08a886d0cf5bc1d.png"},
   {"n":"مرّرا","d":"النهضة","lat":26.38194,"lng":50.14824,"city":"dammam","s":"hs","lg":"a:9b3e8737cdd27d7ee7c6850ae51345b8.png"},
   {"n":"سينابون","d":"النهضة","lat":26.38208,"lng":50.14812,"city":"dammam","s":"hs","lg":"a:a08505f4282561b118486e9d3af3996b.jpg"},

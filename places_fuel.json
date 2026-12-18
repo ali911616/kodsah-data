@@ -1,6 +1,6 @@
 {
- "version": 202612112345,
- "generatedAt": "2026-12-11T20:45:05Z",
+ "version": 202612181350,
+ "generatedAt": "2026-12-18T10:50:24Z",
  "category": "fuel",
  "attribution": "المواقع من مواقع السلاسل الرسمية ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -1203,6 +1203,7 @@
   {"n":"Pure in","lat":21.60806,"lng":39.12749,"city":"jeddah"},
   {"lat":21.60995,"lng":39.13832,"city":"jeddah"},
   {"lat":21.61102,"lng":39.14281,"city":"jeddah"},
+  {"n":"نقز","lat":21.61213,"lng":39.18778,"city":"jeddah"},
   {"n":"الساهر","lat":21.61279,"lng":39.23995,"city":"jeddah"},
   {"lat":21.61304,"lng":39.15017,"city":"jeddah"},
   {"n":"apsco","lat":21.61324,"lng":39.18847,"city":"jeddah"},

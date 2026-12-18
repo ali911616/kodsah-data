@@ -1,6 +1,6 @@
 {
- "version": 202612112345,
- "generatedAt": "2026-12-11T20:45:05Z",
+ "version": 202612181350,
+ "generatedAt": "2026-12-18T10:50:24Z",
  "category": "atm",
  "attribution": "المواقع من مواقع السلاسل الرسمية ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -13,7 +13,7 @@
   {"id":"sab","name":"الأول (ساب)","logo":null,"count":66},
   {"id":"albilad","name":"البلاد","logo":null,"count":61},
   {"id":"enbd","name":"الإمارات دبي الوطني","logo":null,"count":53},
-  {"id":"aljazira","name":"الجزيرة","logo":null,"count":45},
+  {"id":"aljazira","name":"الجزيرة","logo":null,"count":46},
   {"id":"bsf","name":"الفرنسي","logo":null,"count":43}
  ],
  "places": [
@@ -572,6 +572,7 @@
   {"n":"صراف آلي","c":"aljazira","lat":21.58252,"lng":39.15428,"city":"jeddah"},
   {"n":"فرع بنك","c":"aljazira","lat":21.58749,"lng":39.15817,"city":"jeddah","h":"Su-Th 09:30-16:30; Fr,Sa off"},
   {"n":"فرع بنك","c":"aljazira","lat":21.60579,"lng":39.12031,"city":"jeddah"},
+  {"n":"صراف آلي","c":"aljazira","lat":21.61215,"lng":39.1879,"city":"jeddah"},
   {"n":"صراف آلي","c":"aljazira","lat":21.62381,"lng":39.15326,"city":"jeddah"},
   {"n":"فرع بنك","c":"alrajhi","lat":21.39925,"lng":39.44047,"city":"jeddah","h":"09:00-13:00"},
   {"n":"فرع بنك","c":"alrajhi","lat":21.43618,"lng":39.27786,"city":"jeddah"},

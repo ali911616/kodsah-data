@@ -1,10 +1,10 @@
 {
- "version": 202612112345,
- "generatedAt": "2026-12-11T20:45:05Z",
+ "version": 202612181350,
+ "generatedAt": "2026-12-18T10:50:24Z",
  "category": "clothes",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
-  {"id":"general","name":"ملابس عامة","logo":null,"count":594},
+  {"id":"general","name":"ملابس عامة","logo":null,"count":596},
   {"id":"abayas","name":"العبايات","logo":null,"count":11},
   {"id":"children","name":"ملابس الأطفال","logo":null,"count":4}
  ],
@@ -27,7 +27,7 @@
   {"n":"ردتاغ","c":"general","lat":20.24347,"lng":41.63902,"city":"baha","h":"Fr 15:00-23:30; Mo-Th,Sa-Su 09:30-12:00,15:00-23:30","t":"+966 800 304 3113"},
   {"n":"ردتاغ","c":"general","lat":19.99025,"lng":42.5997,"city":"bisha","h":"Fr 15:00-23:30; Mo-We,Su 09:30-12:00,15:00-23:30; Th,Sa 09:30-12:00,13:00-23:30","t":"+966 800 304 3113"},
   {"n":"Max","c":"general","lat":26.32634,"lng":43.98996,"city":"buraidah"},
-  {"n":"ردتاغ","c":"general","lat":26.33135,"lng":43.96037,"city":"buraidah","h":"Mo-Su 14:00-23:30","t":"+966 800 304 3113"},
+  {"n":"ردتاغ","c":"general","lat":26.33061,"lng":43.96085,"city":"buraidah","h":"Mo-Su 14:00-23:30","t":"+966 800 304 3113"},
   {"n":"ممنون","c":"general","lat":26.36707,"lng":43.94077,"city":"buraidah"},
   {"n":"ردتاغ","c":"general","lat":26.36935,"lng":43.9609,"city":"buraidah","h":"Fr 14:00-23:30; Mo-Th,Sa-Su 09:30-23:30","t":"+966 16 382 3904"},
   {"n":"ردتاغ","c":"general","lat":26.37515,"lng":43.93604,"city":"buraidah","h":"Fr 14:00-23:30; Mo-Th,Sa-Su 09:30-23:30","t":"+966 800 304 3113"},
@@ -56,7 +56,9 @@
   {"n":"fain look","c":"general","lat":26.44429,"lng":50.06755,"city":"dammam","h":"Mo-Su 09:00-22:00"},
   {"n":"YARA INTERNATIONAL TRADE MARK","c":"general","lat":26.44432,"lng":50.06828,"city":"dammam","h":"Mo-Su 09:00-22:00"},
   {"n":"سوق الجملة","c":"general","lat":26.44494,"lng":50.1035,"city":"dammam"},
+  {"n":"جزيرة التوفير","c":"general","lat":26.44662,"lng":50.06313,"city":"dammam"},
   {"n":"سوق الحب","c":"general","lat":26.44706,"lng":50.10237,"city":"dammam"},
+  {"n":"ماكس","c":"general","lat":26.44829,"lng":50.06294,"city":"dammam"},
   {"n":"ردتاغ","c":"general","lat":26.45659,"lng":50.11543,"city":"dammam","h":"Fr 14:00-23:30; Mo-Th,Sa-Su 09:30-23:30","t":"+966 13 809 6866"},
   {"n":"Centrepoint","c":"general","lat":26.45936,"lng":50.08181,"city":"dammam"},
   {"n":"ردتاغ","c":"general","lat":26.46178,"lng":50.06449,"city":"dammam","h":"Fr 14:00-23:30; Mo-Th,Sa-Su 09:30-23:30","t":"+966 13 835 7650"},
