@@ -1,6 +1,6 @@
 {
- "version": 202612122226,
- "generatedAt": "2026-12-12T19:26:13Z",
+ "version": 202612241730,
+ "generatedAt": "2026-12-24T14:30:09Z",
  "category": "jewelry",
  "attribution": "المواقع من مواقع السلاسل الرسمية ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -106,6 +106,7 @@
   {"n":"بالطيف","lat":24.64492,"lng":46.71729,"city":"riyadh"},
   {"n":"الحضن","lat":24.67857,"lng":46.69457,"city":"riyadh"},
   {"n":"اسواق الهرم","lat":24.69146,"lng":46.80754,"city":"riyadh"},
+  {"n":"10:10 Labs","lat":24.6915,"lng":46.63275,"city":"riyadh"},
   {"lat":24.70388,"lng":46.68081,"city":"riyadh"},
   {"n":"مجوهرات ملاكايت","lat":24.73494,"lng":46.66307,"city":"riyadh"},
   {"lat":24.73785,"lng":46.79824,"city":"riyadh"},

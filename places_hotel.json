@@ -1,6 +1,6 @@
 {
- "version": 202612122226,
- "generatedAt": "2026-12-12T19:26:13Z",
+ "version": 202612241730,
+ "generatedAt": "2026-12-24T14:30:09Z",
  "category": "hotel",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -226,7 +226,6 @@
   {"n":"بارك إن","lat":21.64642,"lng":39.14191,"city":"jeddah"},
   {"lat":21.64837,"lng":39.14053,"city":"jeddah"},
   {"n":"The Jeddah EDITION","lat":21.65033,"lng":39.10126,"city":"jeddah","t":"012 514 0000"},
-  {"n":"Mohammadiyah Village","lat":21.6507,"lng":39.12872,"city":"jeddah"},
   {"n":"لو شاتو","lat":21.66525,"lng":39.12244,"city":"jeddah"},
   {"n":"Sheraton Red Sea Resort","lat":21.73327,"lng":39.07004,"city":"jeddah"},
   {"n":"Annakheel Resort","lat":21.76008,"lng":39.13101,"city":"jeddah"},
@@ -1535,7 +1534,7 @@
   {"lat":24.69056,"lng":46.7243,"city":"riyadh"},
   {"n":"Abha Palace","lat":24.69137,"lng":46.71898,"city":"riyadh"},
   {"n":"Almuthana","lat":24.69261,"lng":46.68244,"city":"riyadh"},
-  {"n":"كونراد","lat":24.69478,"lng":46.63308,"city":"riyadh"},
+  {"n":"كونراد","lat":24.69475,"lng":46.63304,"city":"riyadh"},
   {"n":"فندق نارسيس","lat":24.69577,"lng":46.68356,"city":"riyadh"},
   {"n":"Al Muhaidb Tahaliya Hotel","lat":24.69611,"lng":46.68171,"city":"riyadh"},
   {"n":"Rand","lat":24.69803,"lng":46.668,"city":"riyadh"},
@@ -1813,6 +1812,7 @@
   {"n":"Alfaleh","lat":26.29912,"lng":44.81604},
   {"n":"فندق السلام","lat":26.44153,"lng":43.25357},
   {"lat":26.60773,"lng":37.92269},
+  {"n":"Hyatt Place AlUla","lat":26.61132,"lng":37.92602,"h":"24/7"},
   {"n":"Al Madal Hotel","lat":26.61208,"lng":37.92292,"t":"0148840249"},
   {"n":"Madain Saleh Hotel","lat":26.62739,"lng":37.92814},
   {"n":"Al-Ula Arac Hotel","lat":26.66674,"lng":37.90795,"t":"+966048200100"},

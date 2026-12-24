@@ -1,6 +1,6 @@
 {
- "version": 202612122226,
- "generatedAt": "2026-12-12T19:26:13Z",
+ "version": 202612241730,
+ "generatedAt": "2026-12-24T14:30:09Z",
  "category": "hardware",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -30,6 +30,7 @@
   {"n":"أجهزة مصدر","lat":26.29814,"lng":43.98836,"city":"buraidah","h":"Mo-Th,Sa-Su 07:00-12:00,15:00-18:30"},
   {"n":"مدار لمواد البناء","d":"حي السلام الغربي","lat":26.30213,"lng":43.98714,"city":"buraidah","h":"Sa-Th 07:00-12:00,14:30-17:30; Fr off"},
   {"n":"مصدر للتجهيزات الفنية","lat":26.34529,"lng":43.94968,"city":"buraidah","h":"Mo-Th,Sa-Su 07:30-12:00,14:00-18:30"},
+  {"n":"صخور الأندلس للسيراميك والرخام","lat":26.41931,"lng":43.91278,"city":"buraidah"},
   {"c":"saco","lat":26.38748,"lng":50.0753,"city":"dammam","h":"Mo-Th, Sa, Su 08:00-22:45; Fr 16:00-23:45","t":"+966138027327"},
   {"n":"Abahsain","lat":26.34191,"lng":50.1966,"city":"dammam"},
   {"n":"Lincoln","lat":26.34203,"lng":50.19654,"city":"dammam"},
@@ -199,6 +200,7 @@
   {"n":"مصدر للتجهيزات الفنية","lat":24.64285,"lng":46.72474,"city":"riyadh","h":"Mo-Th,Sa-Su 07:30-12:00,14:00-18:30"},
   {"n":"Rana Warehouse","lat":24.64418,"lng":46.89198,"city":"riyadh"},
   {"n":"United electricals (Morden wonders )","lat":24.64678,"lng":46.72265,"city":"riyadh","h":"Sa-Th 08:00-12:00, 16:00-21:00"},
+  {"n":"مؤسسة سحابة الكهرباء للتجارة","lat":24.64839,"lng":46.72351,"city":"riyadh","h":"Sa-Th 08:00-17:00"},
   {"lat":24.64978,"lng":46.70651,"city":"riyadh"},
   {"n":"مصدر","lat":24.65329,"lng":46.80154,"city":"riyadh","h":"Mo-Th,Sa-Su 07:00-12:00,14:30-17:30"},
   {"lat":24.6575,"lng":46.73758,"city":"riyadh"},

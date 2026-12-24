@@ -1,6 +1,6 @@
 {
- "version": 202612122226,
- "generatedAt": "2026-12-12T19:26:13Z",
+ "version": 202612241730,
+ "generatedAt": "2026-12-24T14:30:09Z",
  "category": "other",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -373,7 +373,6 @@
   {"n":"نادي التعاون","l":"نادي رياضي","g":"club=sport","lat":26.35438,"lng":43.9529,"city":"buraidah"},
   {"n":"قصر أمير منطقة القصيم","l":"قلعة","g":"historic=castle","lat":26.35438,"lng":43.96052,"city":"buraidah"},
   {"n":"مركز بث الإذاعة في القصيم Qassim TV station","l":"استوديو","g":"amenity=studio","lat":26.35584,"lng":43.96189,"city":"buraidah"},
-  {"n":"ارابيكا ستار‎‏","l":"بن وقهوة","g":"shop=coffee","lat":26.35676,"lng":43.96549,"city":"buraidah","h":"24/7"},
   {"n":"عصاير الريف","l":"محل مشروبات","g":"shop=beverages","lat":26.35703,"lng":43.95217,"city":"buraidah"},
   {"n":"بيكري","l":"محل","g":"shop=yes","lat":26.36009,"lng":43.94684,"city":"buraidah"},
   {"n":"مكتبة الملك سعود","l":"مكتبة عامة","g":"amenity=library","lat":26.36161,"lng":43.94448,"city":"buraidah"},
