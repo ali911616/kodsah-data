@@ -1,6 +1,6 @@
 {
-  "version": 202612241730,
-  "generatedAt": "2026-12-24T14:30:08Z",
+  "version": 202612251436,
+  "generatedAt": "2026-12-25T11:36:39Z",
   "attribution": "مواقع بعض الفروع من خرائط OpenStreetMap ©",
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -489,7 +489,7 @@
     {"chain":"lulu","name":null,"city":"الدمام","lat":26.42739,"lng":50.09709,"source":"osm"},
     {"chain":"lulu","name":"Prince Mohammed Bin Fahad Road","city":"الدمام","lat":26.45905,"lng":50.12161,"source":"osm"},
     {"chain":"lulu","name":null,"city":"الرياض","lat":24.55457,"lng":46.51685,"source":"osm"},
-    {"chain":"lulu","name":"King Faisal","city":"الرياض","lat":24.66358,"lng":46.7033,"source":"osm"},
+    {"chain":"lulu","name":"King Faisal","city":"الرياض","lat":24.66366,"lng":46.7038,"source":"osm"},
     {"chain":"lulu","name":null,"city":"الرياض","lat":24.66789,"lng":46.6192,"source":"osm"},
     {"chain":"lulu","name":null,"city":"الرياض","lat":24.75329,"lng":46.82281,"source":"osm"},
     {"chain":"lulu","name":null,"city":"الرياض","lat":24.81781,"lng":46.66531,"source":"osm"},
