@@ -1,7 +1,7 @@
 {
- "version": 202612240124,
- "generatedAt": "2026-12-23T22:24:54Z",
- "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-24"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2026-12-24"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2026-12-24"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2026-12-24"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
+ "version": 202612250625,
+ "generatedAt": "2026-12-25T03:25:58Z",
+ "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-24"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2026-12-25"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2026-12-25"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2026-12-25"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
  "images": {"a": "https://images.deliveryhero.io/image/hungerstation/restaurant/logo_ar/", "b": "https://hungerstation.dhmedia.io/image/hungerstation/restaurant/logo_ar/", "c": "https://hungerstation.dhmedia.io/image/vg-profile/brandAsset/listing/me01-prd/", "d": "https://images.deliveryhero.io/image/vg-profile/brandAsset/listing/me01-prd/"},
  "chains": [
   {"name":"ماكدونالدز","kitchens":["مأكولات سريعة","ساندوتشات","حلى"],"logo":"b:3cb17168778e374e5586678a73a9047c.jpg","rating":4.1,"ratings":224665,"toyou":{"rating":4.2,"url":"https://toyou.io/ar/riyadh/burgers/mcdonalds-ksa/"}},
@@ -9904,7 +9904,7 @@
   {"name":"تالا الشام","kitchens":["ساندوتشات","مأكولات سريعة","عربي"],"logo":"a:307651f17b59c34ceef07f2b23ab8f08.png","rating":4.1,"ratings":15},
   {"name":"نوفا جوس","kitchens":["عصائر"],"logo":"a:b52177f1b82fc5b06620cae2d89b31df.jpeg","rating":4.6,"ratings":15},
   {"name":"ديوانية الساعة","kitchens":["حلى","مشروبات","سعودي"],"logo":"a:cee1fe2ebf30da630860fe8d7351638e.jfif","rating":4.4,"ratings":14},
-  {"name":"ورق عناب","kitchens":["عربي"],"logo":"a:3bd623c082d8cd08fa78371dcb451266.jpg","rating":4.0,"ratings":14},
+  {"name":"ورق عناب","kitchens":["عربي"],"logo":"a:3bd623c082d8cd08fa78371dcb451266.jpg","rating":3.9,"ratings":14},
   {"name":"باركود","kitchens":["حلى","مخبوزات","قهوة"],"logo":"a:67713c3b2a6ad4eed1213661fa57ae78.jpg","rating":4.6,"ratings":14},
   {"name":"دي ميلانو","kitchens":["حلى","إيطالي","مخبوزات"],"logo":"a:bfb43f70352a84fb960862c9cecd15fe.png","rating":4.6,"ratings":14},
   {"name":"فيلا روزا","kitchens":["مشويات","عربي","الإفطار"],"logo":"a:a99920c7dc712e95f3e92a64ce7e3f73.png","rating":4.7,"ratings":14},
