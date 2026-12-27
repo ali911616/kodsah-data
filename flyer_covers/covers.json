@@ -247,6 +247,14 @@
   "p1": "farm-1011-d8-a7-d9-84-d8-ac-d9-86-d9-88-d8-a8-d9-8a-d8-a9-20261222.b97a82d9fa.jpg",
   "w": 480
  },
+ "farm-1240email-monday-20261224": {
+  "bytes": 45632,
+  "file": "https://farm.com.sa/PDF/Offers/Ar/1240email_monday.pdf",
+  "fileBytes": 1105052,
+  "h": 272,
+  "p1": "farm-1240email-monday-20261224.37124109a1.jpg",
+  "w": 480
+ },
  "farm-335-d8-a7-d9-84-d9-85-d9-85-d9-84-d9-83-d8-a9-20261222": {
   "bytes": 82551,
   "h": 639,
@@ -407,10 +415,12 @@
   "p1": "nokhba-offers-20261216.5acf3fbaa8.jpg",
   "w": 480
  },
- "noori-20261216": {
-  "bytes": 105826,
+ "noori-20261227": {
+  "bytes": 90261,
+  "file": "https://noori.com.sa/wp-content/uploads/2020/12/Noori-promotions-35-26.pdf",
+  "fileBytes": 8609935,
   "h": 604,
-  "p1": "noori-20261216.9554f744f6.jpg",
+  "p1": "noori-20261227.bfafb09108.jpg",
   "w": 480
  },
  "othaim-1mvbkfv9enjcko70s9cxoq-97": {
@@ -419,16 +429,28 @@
   "p1": "othaim-1mvbkfv9enjcko70s9cxoq-97.4aa447d04d.jpg",
   "w": 480
  },
- "othaim-5bcoug824yok37xvt3m8vk-732": {
-  "bytes": 96922,
-  "h": 629,
-  "p1": "othaim-5bcoug824yok37xvt3m8vk-732.82c2926cc0.jpg",
+ "othaim-4rthrdi9khffgc43nqwlhz-561": {
+  "bytes": 78992,
+  "file": "https://assets.ctfassets.net/l7jj78cw6vpe/4rtHrDI9khfFGc43nqWlhZ/0da24bff2fbf2aa1818f29f52bfbfcaa/fresh-01.pdf",
+  "fileBytes": 3802126,
+  "h": 816,
+  "p1": "othaim-4rthrdi9khffgc43nqwlhz-561.15171b87a3.jpg",
   "w": 480
  },
- "othaim-6ncp2ahldlcpq7oojcszfk-750": {
-  "bytes": 100666,
+ "othaim-5bcoug824yok37xvt3m8vk-739": {
+  "bytes": 96922,
+  "file": "https://assets.ctfassets.net/l7jj78cw6vpe/5bcOuG824YoK37XVt3M8vK/91222aa64373d93aa46b4b4210e88b9a/OthaimCorners.pdf",
+  "fileBytes": 1244717,
   "h": 629,
-  "p1": "othaim-6ncp2ahldlcpq7oojcszfk-750.ac751bd3de.jpg",
+  "p1": "othaim-5bcoug824yok37xvt3m8vk-739.82c2926cc0.jpg",
+  "w": 480
+ },
+ "othaim-6ncp2ahldlcpq7oojcszfk-757": {
+  "bytes": 100666,
+  "file": "https://downloads.ctfassets.net/l7jj78cw6vpe/6Ncp2ahLdlCPq7OojcsZFK/d82be424e174463f6b2a767a73f86000/Supermarkets.pdf",
+  "fileBytes": 13891463,
+  "h": 629,
+  "p1": "othaim-6ncp2ahldlcpq7oojcszfk-757.ac751bd3de.jpg",
   "w": 480
  },
  "panda-h9f6mmcrzp-20261222": {
@@ -437,10 +459,12 @@
   "p1": "panda-h9f6mmcrzp-20261222.3aed0ccab4.jpg",
   "w": 480
  },
- "sanam-flyer-20261223": {
-  "bytes": 93801,
+ "sanam-flyer-20261227": {
+  "bytes": 96720,
+  "file": "https://sanam.sa/wp-content/uploads/2026/12/%D8%B9%D8%B1%D9%88%D8%B6-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1.pdf",
+  "fileBytes": 30029349,
   "h": 679,
-  "p1": "sanam-flyer-20261223.af7d56dc8d.jpg",
+  "p1": "sanam-flyer-20261227.d77ee6c604.jpg",
   "w": 480
  },
  "tamimi-42-20261223": {
