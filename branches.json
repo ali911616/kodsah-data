@@ -1,6 +1,6 @@
 {
-  "version": 202612301445,
-  "generatedAt": "2026-12-30T11:45:26Z",
+  "version": 202612311455,
+  "generatedAt": "2026-12-31T11:55:02Z",
   "attribution": "مواقع بعض الفروع من خرائط OpenStreetMap ©",
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -8,7 +8,7 @@
   },
   "counts": {
     "alraya": 42,
-    "alwafa": 10,
+    "alwafa": 14,
     "bindawood": 24,
     "carrefour": 16,
     "danube": 74,
@@ -78,6 +78,10 @@
     {"chain":"alwafa","name":null,"city":"الرياض","lat":24.66691,"lng":46.78294,"source":"official"},
     {"chain":"alwafa","name":null,"city":"الرياض","lat":24.67244,"lng":46.7399,"source":"official"},
     {"chain":"alwafa","name":null,"city":"الرياض","lat":24.67675,"lng":46.72247,"source":"official"},
+    {"chain":"alwafa","name":null,"city":"الطائف","lat":21.27306,"lng":40.40702,"source":"official"},
+    {"chain":"alwafa","name":null,"city":"جدة","lat":21.44135,"lng":39.25961,"source":"official"},
+    {"chain":"alwafa","name":null,"city":"جدة","lat":21.5096,"lng":39.17832,"source":"official"},
+    {"chain":"alwafa","name":null,"city":"مكة المكرمة","lat":21.37494,"lng":39.80517,"source":"official"},
     {"chain":"bindawood","name":null,"city":"الطائف","lat":21.24677,"lng":40.41329,"source":"official"},
     {"chain":"bindawood","name":null,"city":"الطائف","lat":21.26489,"lng":40.41337,"source":"official"},
     {"chain":"bindawood","name":null,"city":"المدينة المنورة","lat":24.42283,"lng":39.58404,"source":"official"},
