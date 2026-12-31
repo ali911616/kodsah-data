@@ -1,8 +1,10 @@
 {
- "abraj-haram-weekly-20261215": {
-  "bytes": 93929,
+ "abraj-haram-weekly-20261231": {
+  "bytes": 87578,
+  "file": "https://www.abrajhypermarket.com/offers/haram/abraj-hyper-market-weekly-offers.pdf",
+  "fileBytes": 7253297,
   "h": 633,
-  "p1": "abraj-haram-weekly-20261215.f00361b003.jpg",
+  "p1": "abraj-haram-weekly-20261231.a8d8f4e1bc.jpg",
   "w": 480
  },
  "abraj-rashidiya-weekly-20261229": {
@@ -13,24 +15,12 @@
   "p1": "abraj-rashidiya-weekly-20261229.49e5722586.jpg",
   "w": 480
  },
- "abraj-zaidy-weekly-20261229": {
-  "bytes": 98011,
+ "abraj-zaidy-weekly-20261231": {
+  "bytes": 102059,
   "file": "https://www.abrajhypermarket.com/offers/zaidy/abraj-hyper-market-weekly-offers.pdf",
-  "fileBytes": 3709469,
-  "h": 633,
-  "p1": "abraj-zaidy-weekly-20261229.01dbb6721d.jpg",
-  "w": 480
- },
- "alamer-15-21-1448-20261224": {
-  "bytes": 88974,
-  "h": 637,
-  "p1": "alamer-15-21-1448-20261224.9fc90f5681.jpg",
-  "w": 480
- },
- "alghoneim-tawseel-promotion-20261224171316626-20261224": {
-  "bytes": 98774,
-  "h": 686,
-  "p1": "alghoneim-tawseel-promotion-20261224171316626-20261224.ce3e4983be.jpg",
+  "fileBytes": 8431344,
+  "h": 632,
+  "p1": "abraj-zaidy-weekly-20261231.e9ac1dd828.jpg",
   "w": 480
  },
  "alwafa-4581": {
@@ -325,6 +315,14 @@
   "p1": "lulu-western-002539577f8d166055996-20261230.5fa6917940.jpg",
   "w": 300
  },
+ "muntazah-f-and-s01-2027-7a0ee310d3-20261231": {
+  "bytes": 73439,
+  "file": "https://muntazah.com/uploads/F_and_S01_2027_7a0ee310d3.pdf",
+  "fileBytes": 587744,
+  "h": 850,
+  "p1": "muntazah-f-and-s01-2027-7a0ee310d3-20261231.138d355214.jpg",
+  "w": 480
+ },
  "muntazah-flyer01-30-12-2026-e40510c4f7-20261230": {
   "bytes": 94125,
   "file": "https://muntazah.com/uploads/flyer01_30_12_2026_e40510c4f7.pdf",
@@ -341,28 +339,28 @@
   "p1": "muntazah-mtz-3-8c72cec441-20261230.d64c901998.jpg",
   "w": 480
  },
- "nahdi-beauty-flyer-dad6808d": {
-  "bytes": 69939,
-  "h": 679,
-  "p1": "nahdi-beauty-flyer-dad6808d.6169b3abea.jpg",
+ "nahdi-beauty-flyer-32f78781": {
+  "bytes": 64941,
+  "h": 678,
+  "p1": "nahdi-beauty-flyer-32f78781.c702150b5c.jpg",
   "w": 480
  },
- "nahdi-mom-baby-flyer-59860473": {
-  "bytes": 70535,
+ "nahdi-mom-baby-flyer-e7594a6b": {
+  "bytes": 66440,
   "h": 679,
-  "p1": "nahdi-mom-baby-flyer-59860473.23d83c4f3d.jpg",
+  "p1": "nahdi-mom-baby-flyer-e7594a6b.1a35e8f8ce.jpg",
   "w": 480
  },
- "nahdi-pc-flyer-af328ee9": {
-  "bytes": 70803,
+ "nahdi-pc-flyer-7fb5ca32": {
+  "bytes": 66130,
   "h": 679,
-  "p1": "nahdi-pc-flyer-af328ee9.3eee76b311.jpg",
+  "p1": "nahdi-pc-flyer-7fb5ca32.3517be952a.jpg",
   "w": 480
  },
- "nahdi-wellness-flyer-1037e6a3": {
-  "bytes": 69905,
+ "nahdi-wellness-flyer-40ae6f85": {
+  "bytes": 66065,
   "h": 679,
-  "p1": "nahdi-wellness-flyer-1037e6a3.739b516a51.jpg",
+  "p1": "nahdi-wellness-flyer-40ae6f85.2024d5bf77.jpg",
   "w": 480
  },
  "nesto-47518": {
@@ -443,28 +441,6 @@
   "fileBytes": 4149389,
   "h": 665,
   "p1": "nesto-47533.3ef672e4a8.jpg",
-  "w": 480
- },
- "nesto-47566": {
-  "bytes": 106414,
-  "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1798636730_bk2y0HrH2vWwZRoGAITV.PDF",
-  "fileBytes": 743229,
-  "h": 665,
-  "p1": "nesto-47566.57642fa0d0.jpg",
-  "w": 480
- },
- "nesto-47571": {
-  "bytes": 105153,
-  "file": "https://nestooffers.s3.ap-south-1.amazonaws.com/offers-pdf/1798637014_U8Q2HLtZzns3Jmyf5Zlo.pdf",
-  "fileBytes": 736701,
-  "h": 665,
-  "p1": "nesto-47571.a63a7d0b08.jpg",
-  "w": 480
- },
- "nokhba-offers-20261216": {
-  "bytes": 112429,
-  "h": 661,
-  "p1": "nokhba-offers-20261216.5acf3fbaa8.jpg",
   "w": 480
  },
  "noori-20261227": {
