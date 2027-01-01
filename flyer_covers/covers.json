@@ -39,14 +39,6 @@
   "p1": "alwafa-4585.83c53266d1.jpg",
   "w": 480
  },
- "alwafa-4606": {
-  "bytes": 113989,
-  "file": "https://alwafahyper.com/uploads/offer_gallery/oSwUaF6O4K_1798635272.pdf",
-  "fileBytes": 972049,
-  "h": 680,
-  "p1": "alwafa-4606.4e47b5fc86.jpg",
-  "w": 480
- },
  "bindawood-130-1798614082": {
   "bytes": 86029,
   "file": "https://s3.eu-west-1.amazonaws.com/aym-bindawood-production//spree/content/brochures/130/document/original/e23ba271a6687ecb9a4192f61c624556.pdf",
@@ -331,14 +323,6 @@
   "p1": "muntazah-flyer01-30-12-2026-e40510c4f7-20261230.ffeb15d898.jpg",
   "w": 480
  },
- "muntazah-mtz-3-8c72cec441-20261230": {
-  "bytes": 81791,
-  "file": "https://muntazah.com/uploads/MTZ_3_8c72cec441.pdf",
-  "fileBytes": 1238738,
-  "h": 850,
-  "p1": "muntazah-mtz-3-8c72cec441-20261230.d64c901998.jpg",
-  "w": 480
- },
  "nahdi-beauty-flyer-32f78781": {
   "bytes": 64941,
   "h": 678,
@@ -441,6 +425,14 @@
   "fileBytes": 4149389,
   "h": 665,
   "p1": "nesto-47533.3ef672e4a8.jpg",
+  "w": 480
+ },
+ "nokhba-offers-20270101": {
+  "bytes": 103567,
+  "file": "https://alnokhbahmarket.com/main/offers.pdf",
+  "fileBytes": 4355118,
+  "h": 570,
+  "p1": "nokhba-offers-20270101.3e8fbb86b6.jpg",
   "w": 480
  },
  "noori-20261227": {
