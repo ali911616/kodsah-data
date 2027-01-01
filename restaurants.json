@@ -1,7 +1,7 @@
 {
- "version": 202612302030,
- "generatedAt": "2026-12-30T17:30:14Z",
- "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-30"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2026-12-30"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2026-12-30"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2026-12-30"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
+ "version": 202701010705,
+ "generatedAt": "2027-01-01T04:05:33Z",
+ "apps": {"hungerstation": {"name": "هنقرستيشن", "url": "https://hungerstation.com/sa-ar", "updated": "2026-12-30"}, "toyou": {"name": "تويو", "url": "https://toyou.io/ar", "coupon": "toyou", "updated": "2027-01-01"}, "dominos": {"name": "موقع دومينوز", "url": "https://www.dominos.sa/", "updated": "2027-01-01"}, "shawarmer": {"name": "شاورمر مباشرة", "url": "https://shawarmer.com/ar", "kind": "official", "updated": "2027-01-01"}, "mamanoura": {"name": "ماما نورة مباشرة", "url": "https://mamanoura.com/ar/menu-page/", "kind": "official", "updated": "2026-11-27"}},
  "images": {"a": "https://images.deliveryhero.io/image/hungerstation/restaurant/logo_ar/", "b": "https://hungerstation.dhmedia.io/image/hungerstation/restaurant/logo_ar/", "c": "https://hungerstation.dhmedia.io/image/vg-profile/brandAsset/listing/me01-prd/", "d": "https://images.deliveryhero.io/image/vg-profile/brandAsset/listing/me01-prd/"},
  "chains": [
   {"name":"ماكدونالدز","kitchens":["مأكولات سريعة","ساندوتشات","حلى"],"logo":"b:3cb17168778e374e5586678a73a9047c.jpg","rating":4.2,"ratings":219849,"toyou":{"rating":4.2,"url":"https://toyou.io/ar/riyadh/burgers/mcdonalds-ksa/"}},
@@ -13855,6 +13855,7 @@
   {"name":"وتر البن","kitchens":["حلى","قهوة"],"logo":"b:507ff838eb11cc14ce91c931d7bc9e33.jpeg","rating":null,"ratings":0}
  ],
  "offers": [
+  {"city":"all","name":"دومينوز بيتزا","offer":"أي 2 بيتزا الدومينو أو أكثر = ١٩ ريال للواحدة · 19 ريال","rating":null,"cuisine":"بيتزا","image":null,"app":"dominos"},
   {"city":"all","name":"دومينوز بيتزا","offer":"احصل على اي من الأطباق ب |20| للواحد (البيتزا الوسط بالعجينة الأصلية والأصناف الجانبية) · 20 ريال","rating":null,"cuisine":"بيتزا","image":null,"app":"dominos"},
   {"city":"all","name":"دومينوز بيتزا","offer":"بيتزا الدومينو الجديدة كلياً ، مع بطاطس الودجز، وصوص من اختيارك، ولعبة بازل ممتعة. مع كود QR عشان تفتح هدايا رقمية حصرية داخل عالم ماينكرافت دانجينزII · 29 ريال","rating":null,"cuisine":"بيتزا","image":null,"app":"dominos"},
   {"city":"all","name":"دومينوز بيتزا","offer":"أي 2 بيتزا كبيرة وأكثر بـ |29| للواحدة · 29 ريال","rating":null,"cuisine":"بيتزا","image":null,"app":"dominos"},
@@ -13868,9 +13869,9 @@
   {"city":"all","name":"شاورمر","offer":"أحدية شاورمر (أبو خلطة لحم) · 19 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
   {"city":"all","name":"شاورمر","offer":"سيراتشاورما وجبة · 19 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
   {"city":"all","name":"شاورمر","offer":"سيراتشاورما · 19 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
-  {"city":"all","name":"شاورمر","offer":"المكرمل وجبة · 19 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
-  {"city":"all","name":"شاورمر","offer":"المكرمل · 19 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
-  {"city":"all","name":"شاورمر","offer":"تمكيس فى كيس · 27 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"}
+  {"city":"all","name":"شاورمر","offer":"انبسطوووا- المكرمل · 25 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
+  {"city":"all","name":"شاورمر","offer":"انبسطوووا- تنوري · 25 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"},
+  {"city":"all","name":"شاورمر","offer":"انبسطوووا- نحيفات · 25 ريال","rating":null,"cuisine":"شاورما","image":null,"app":"shawarmer"}
  ],
  "deals": [
   {"brand":"شاورمر","dish":"بوكس الديوانية","image":"https://hungerstation.dhmedia.io/image/global-menu-service/HS_SA/pos-chain/SH-HS/e949ea4c44f3cfa3144e4ecfc0eca8a5.png","prices":[{"app":"shawarmer","price":129.0,"url":"https://shawarmer.com/ar/menu/category/gatherings"},{"app":"hungerstation","price":149.0,"url":"https://hungerstation.com/sa-ar/restaurants/regions/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9/%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%B1-62516"}]},
