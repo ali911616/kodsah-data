@@ -1,6 +1,6 @@
 {
- "version": 202612311455,
- "generatedAt": "2026-12-31T11:55:03Z",
+ "version": 202701011611,
+ "generatedAt": "2027-01-01T13:11:16Z",
  "category": "fries",
  "attribution": "المواقع من هنقرستيشن ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -60,7 +60,7 @@
   {"n":"Potato House بطاطس هاوس","lat":21.37056,"lng":39.79043,"city":"makkah","h":"Mo-Su 13:00-03:00"},
   {"n":"ديب فرايز","d":"الشوقية","lat":21.38144,"lng":39.79489,"city":"makkah","s":"hs","lg":"a:42a0260c5bc625bda2e4c17802298aeb.png"},
   {"n":"بطاطس حارتنا","d":"التقوى","lat":21.38618,"lng":39.79899,"city":"makkah","s":"hs","lg":"a:33c23725e06ecb98d5f19f24f7c4d898.jpg"},
-  {"n":"بطاطسيون","d":"الكوثر","lat":26.47905,"lng":50.0556,"city":"qatif","s":"hs","lg":"a:9c9b3fd2d899761a1e9ee95b4276ef87.jpg"},
+  {"n":"بطاطسيُّون","lat":26.47909,"lng":50.05572,"city":"qatif","lg":"a:9c9b3fd2d899761a1e9ee95b4276ef87.jpg"},
   {"n":"البطاطا المشوية الحارة","d":"النقى","lat":26.48888,"lng":50.0344,"city":"qatif","s":"hs","lg":"a:f7fcff1428a5fc9b4510cbc0ee125807.jpg"},
   {"n":"بطاطسيون","d":"المحار","lat":26.516,"lng":50.02253,"city":"qatif","s":"hs","lg":"a:9c9b3fd2d899761a1e9ee95b4276ef87.jpg"},
   {"n":"Blast","lat":26.70562,"lng":50.05209,"city":"qatif"},

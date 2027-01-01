@@ -1,6 +1,6 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "books",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -13,6 +13,8 @@
   {"lat":25.33756,"lng":49.58749,"city":"ahsa"},
   {"lat":25.34111,"lng":49.58676,"city":"ahsa"},
   {"n":"قرطاسية الأحساء","lat":25.36441,"lng":49.57445,"city":"ahsa"},
+  {"n":"مغسلة سيتي كلين","lat":25.42362,"lng":49.71427,"city":"ahsa"},
+  {"n":"قرطاسية نهج القلم","lat":25.42755,"lng":49.71324,"city":"ahsa"},
   {"c":"jarir","lat":26.36401,"lng":43.94443,"city":"buraidah"},
   {"n":"قرطاسية البصر","lat":26.29694,"lng":43.86278,"city":"buraidah"},
   {"n":"مكتبة الرشد","lat":26.358,"lng":43.94959,"city":"buraidah"},

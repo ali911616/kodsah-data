@@ -1,6 +1,6 @@
 {
- "version": 202612311455,
- "generatedAt": "2026-12-31T11:55:03Z",
+ "version": 202701011611,
+ "generatedAt": "2027-01-01T13:11:16Z",
  "category": "bakery",
  "attribution": "المواقع من هنقرستيشن ومن خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -463,7 +463,7 @@
   {"n":"قطنة بيكري","d":"النزهة","lat":26.394,"lng":50.10475,"city":"dammam","s":"hs","lg":"a:a218c620f6ccfc420fce4505ea43d31e.png"},
   {"n":"جولدن براون","d":"النزهة","lat":26.39501,"lng":50.10482,"city":"dammam","s":"hs","lg":"a:29a483e31bad77c34366be525a8f8f26.png"},
   {"n":"كعك الفرح","d":"الروضة","lat":26.39564,"lng":50.08622,"city":"dammam","s":"hs","lg":"a:cb55c83afbc66a956c02ba8ce026cd39.png"},
-  {"n":"بابا خباز","d":"الفيصلية","lat":26.39692,"lng":50.06808,"city":"dammam","s":"hs","lg":"a:8c61dcc9a8eec4d2d05aa9a6073729f8.jpg"},
+  {"n":"بابا خباز","lat":26.39692,"lng":50.06813,"city":"dammam","h":"05:00-24:00","lg":"a:8c61dcc9a8eec4d2d05aa9a6073729f8.jpg"},
   {"n":"ان بيكري","d":"الفيصلية","lat":26.39694,"lng":50.06804,"city":"dammam","s":"hs","lg":"b:3062b844320ba4a6cbc7f33851f38abf.jpeg"},
   {"n":"بابا خباز","d":"النزهة","lat":26.39797,"lng":50.10412,"city":"dammam","s":"hs","lg":"a:8c61dcc9a8eec4d2d05aa9a6073729f8.jpg"},
   {"n":"ان بيكري","d":"النزهة","lat":26.39804,"lng":50.10383,"city":"dammam","s":"hs","lg":"b:3062b844320ba4a6cbc7f33851f38abf.jpeg"},
@@ -2119,6 +2119,7 @@
   {"n":"أوفر جار","d":"التعاون","lat":24.76677,"lng":46.70681,"city":"riyadh","s":"hs","lg":"b:fd63d303062ab0af0f63d365e54b50c6.png"},
   {"n":"تشنك","d":"التعاون","lat":24.76677,"lng":46.70681,"city":"riyadh","s":"hs","lg":"a:11c7ff6325c977fdada45cc62f1818b4.png"},
   {"n":"Sors","lat":24.7669,"lng":46.70699,"city":"riyadh","h":"Mo-Su 12:00-01:00"},
+  {"n":"Coucou Bakery","lat":24.76736,"lng":46.62257,"city":"riyadh"},
   {"n":"لنش روم","d":"التعاون","lat":24.76778,"lng":46.70648,"city":"riyadh","s":"hs","lg":"a:8b6e5b4f0d7e9cc705ab21593bb02006.jpeg"},
   {"n":"جولدن براون","d":"الدرعية","lat":24.76842,"lng":46.57689,"city":"riyadh","s":"hs","lg":"a:29a483e31bad77c34366be525a8f8f26.png"},
   {"n":"أنوش","d":"الرحاب","lat":24.76863,"lng":46.58019,"city":"riyadh","s":"hs","lg":"a:fcd126a59b1b84bded13fe8efc2a5561.jpeg"},

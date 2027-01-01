@@ -1,6 +1,6 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "barber",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -127,6 +127,7 @@
   {"n":"السودانيه","lat":21.50934,"lng":39.78307,"city":"makkah"},
   {"lat":17.53324,"lng":44.20105,"city":"najran"},
   {"lat":17.53382,"lng":44.21278,"city":"najran"},
+  {"n":"لمسات تركية","lat":26.49418,"lng":50.04416,"city":"qatif"},
   {"n":"صالون قاسم للحلاقة","lat":26.56794,"lng":50.06728,"city":"qatif"},
   {"n":"نجيبة للحلاقة الرجالية","lat":26.56933,"lng":50.04888,"city":"qatif"},
   {"n":"أسلوب الاحتراف للحلاقة الرجالية","lat":26.5697,"lng":50.05188,"city":"qatif"},

@@ -1,6 +1,6 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "car_wash",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -26,6 +26,7 @@
   {"n":"مغسلة السيارات الأوتوماتيكية","lat":26.39699,"lng":50.01884,"city":"dammam"},
   {"n":"مغسلة رذاذ لخدمات السيارات","lat":26.39883,"lng":50.04814,"city":"dammam","h":"15:30-23:45"},
   {"n":"مغسلة الواجل","lat":26.40204,"lng":50.03513,"city":"dammam"},
+  {"n":"توش توش","lat":26.40492,"lng":50.06003,"city":"dammam"},
   {"n":"Moon Car Wash","lat":26.40913,"lng":50.05889,"city":"dammam"},
   {"lat":26.45656,"lng":50.12326,"city":"dammam","h":"Mo-Th, Sa, Su 12:00-12:00; Fr 00:00-06:00, 12:00-00:00"},
   {"lat":26.45851,"lng":50.08897,"city":"dammam"},

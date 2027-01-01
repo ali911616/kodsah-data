@@ -1,13 +1,12 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "ac_repair",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
  ],
  "places": [
   {"lat":26.37356,"lng":50.04188,"city":"dammam"},
-  {"n":"لولوه","d":"الجلوية","lat":26.43556,"lng":50.07961,"city":"dammam","h":"24/7"},
   {"n":"ابوعبدالله للتبريد","lat":21.51586,"lng":39.23857,"city":"jeddah"},
   {"n":"مقدس للتبريد","lat":21.51646,"lng":39.23598,"city":"jeddah"},
   {"lat":21.51653,"lng":39.23173,"city":"jeddah"},

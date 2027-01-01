@@ -1,10 +1,10 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "clothes",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
-  {"id":"general","name":"ملابس عامة","logo":null,"count":596},
+  {"id":"general","name":"ملابس عامة","logo":null,"count":598},
   {"id":"abayas","name":"العبايات","logo":null,"count":11},
   {"id":"children","name":"ملابس الأطفال","logo":null,"count":4}
  ],
@@ -406,10 +406,12 @@
   {"n":"كميشيسما ميلانو","c":"general","lat":24.7577,"lng":46.63004,"city":"riyadh"},
   {"n":"Max","c":"general","lat":24.75782,"lng":46.62903,"city":"riyadh"},
   {"n":"تيرانوڤا","c":"general","lat":24.75782,"lng":46.62996,"city":"riyadh"},
+  {"n":"النقادي","c":"general","lat":24.76014,"lng":46.59935,"city":"riyadh"},
   {"n":"سكربزر","c":"general","lat":24.76192,"lng":46.68482,"city":"riyadh"},
   {"n":"Inin","c":"general","lat":24.76491,"lng":46.60958,"city":"riyadh"},
   {"n":"Claw","c":"general","lat":24.76503,"lng":46.60982,"city":"riyadh"},
   {"n":"كياني","c":"general","lat":24.7652,"lng":46.61022,"city":"riyadh"},
+  {"n":"تشيك ستايل","c":"general","lat":24.76659,"lng":46.78927,"city":"riyadh"},
   {"n":"Urban Necessities","c":"general","lat":24.76684,"lng":46.60271,"city":"riyadh"},
   {"n":"محل ملابس","c":"general","lat":24.76687,"lng":46.71726,"city":"riyadh"},
   {"n":"محل ملابس","c":"general","lat":24.76698,"lng":46.71552,"city":"riyadh"},

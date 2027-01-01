@@ -1,6 +1,6 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "electronics",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -68,7 +68,6 @@
   {"n":"شركة الهلال للطباعة الالكترونية","lat":26.40299,"lng":50.1369,"city":"dammam","t":"+966 13 847 2118"},
   {"n":"مطبعة الأنيقة للمطبوعات","lat":26.43321,"lng":50.10134,"city":"dammam"},
   {"n":"مطبعة الدمام الحديثة","lat":26.43439,"lng":50.09669,"city":"dammam"},
-  {"n":"لولوه","d":"الجلوية","lat":26.43556,"lng":50.07961,"city":"dammam","h":"24/7"},
   {"n":"Shads International Establishment","lat":26.43759,"lng":50.09672,"city":"dammam"},
   {"lat":26.44181,"lng":50.09994,"city":"dammam"},
   {"n":"Seiko Building","lat":26.44261,"lng":50.10017,"city":"dammam"},
@@ -113,7 +112,7 @@
   {"n":"نيكسونيت تليفون","lat":21.52937,"lng":39.18342,"city":"jeddah"},
   {"n":"المو سسه الخليجيه السويه","lat":21.53832,"lng":39.17716,"city":"jeddah","h":"Sa-Th 09:00-23:00; Fr 17:00-23:00","t":"0122832199"},
   {"n":"عالم سوني","lat":21.5387,"lng":39.17659,"city":"jeddah"},
-  {"n":"العيسائي معرض","lat":21.54545,"lng":39.19581,"city":"jeddah"},
+  {"n":"العيسائي معرض","lat":21.54549,"lng":39.1958,"city":"jeddah"},
   {"n":"Modern Electronics and Plumbing","lat":21.54627,"lng":39.20216,"city":"jeddah","h":"Mo-Su 10:00-00:00"},
   {"n":"Ayoun Est","lat":21.55093,"lng":39.21466,"city":"jeddah"},
   {"n":"الشركة التجارية العالمية لونا luna","lat":21.55454,"lng":39.16128,"city":"jeddah"},
@@ -236,7 +235,6 @@
   {"lat":24.52263,"lng":46.70853,"city":"riyadh"},
   {"n":"داش لانظمة التحكم","lat":24.54754,"lng":46.88315,"city":"riyadh"},
   {"lat":24.54779,"lng":46.86859,"city":"riyadh"},
-  {"n":"خرائط الصحراء","lat":24.57619,"lng":46.76367,"city":"riyadh"},
   {"n":"مركز سليمان للكماليات","lat":24.58644,"lng":46.68038,"city":"riyadh"},
   {"n":"مساعدة من أجلك H4u","lat":24.63673,"lng":46.54865,"city":"riyadh"},
   {"lat":24.6493,"lng":46.70637,"city":"riyadh"},

@@ -1,6 +1,6 @@
 {
-  "version": 202612311455,
-  "generatedAt": "2026-12-31T11:55:02Z",
+  "version": 202701011507,
+  "generatedAt": "2027-01-01T12:07:44Z",
   "attribution": "مواقع بعض الفروع من خرائط OpenStreetMap ©",
   "map": {
     "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -1857,7 +1857,7 @@
     {"chain":"panda","name":null,"city":"الدمام","lat":26.36036,"lng":50.19062,"source":"osm"},
     {"chain":"panda","name":"هايبر بنده","city":"الدمام","lat":26.36393,"lng":50.07176,"source":"osm"},
     {"chain":"panda","name":"بنده","city":"الدمام","lat":26.3982,"lng":50.06697,"source":"osm"},
-    {"chain":"panda","name":null,"city":"الدمام","lat":26.41162,"lng":50.04606,"source":"osm"},
+    {"chain":"panda","name":"بنده","city":"الدمام","lat":26.41162,"lng":50.04606,"source":"osm"},
     {"chain":"panda","name":"هايبر باندا","city":"الدمام","lat":26.42575,"lng":50.03407,"source":"osm"},
     {"chain":"panda","name":"بنده سوبرماركت الدمام","city":"الدمام","lat":26.42975,"lng":50.06631,"source":"osm"},
     {"chain":"panda","name":"بنده","city":"الدمام","lat":26.44256,"lng":50.11712,"source":"osm"},

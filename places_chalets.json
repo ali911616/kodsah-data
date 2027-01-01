@@ -1,6 +1,6 @@
 {
- "version": 202612181350,
- "generatedAt": "2026-12-18T10:50:24Z",
+ "version": 202701011507,
+ "generatedAt": "2027-01-01T12:07:45Z",
  "category": "chalets",
  "attribution": "المواقع من خرائط OpenStreetMap (© OpenStreetMap contributors، رخصة ODbL).",
  "chains": [
@@ -149,6 +149,7 @@
   {"lat":24.8257,"lng":46.58462,"city":"riyadh"},
   {"lat":24.82625,"lng":46.57447,"city":"riyadh"},
   {"lat":24.82636,"lng":46.57474,"city":"riyadh"},
+  {"n":"شاليهات موفين حي القيروان","d":"القيروان","lat":24.82721,"lng":46.59061,"city":"riyadh"},
   {"lat":24.82801,"lng":46.59079,"city":"riyadh"},
   {"lat":24.82948,"lng":46.58735,"city":"riyadh"},
   {"lat":24.82955,"lng":46.57792,"city":"riyadh"},
